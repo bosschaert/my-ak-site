@@ -157,7 +157,7 @@
   /* named colors */
   --color-light-base: 255 255 255;
   --color-dark-base: 0 0 0;
-  --color-light: rgb(255 255 255);
+  --color-light: #e8f5e9;
   --color-dark: rgb(0 0 0);
   --color-text: light-dark(var(--color-dark), var(--color-light));
   --color-link: light-dark(var(--color-gray-900), var(--color-gray-100));

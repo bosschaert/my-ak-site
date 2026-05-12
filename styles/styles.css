@@ -167,7 +167,7 @@
   --color-shaded: light-dark(#f9f9f9, #111);
 
   /* fonts */
-  --font-family: montserrat, "Trebuchet MS", sans-serif;
+  --font-family: "Times New Roman", "Times Roman", Times, serif;
 
   /* headings */
   --heading-font-size-xxl: 32.44px;
@@ -209,7 +209,7 @@ body {
   margin: 0;
   background-color: var(--color-background);
   color: var(--color-text);
-  font-family: "Trebuchet MS", sans-serif;
+  font-family: "Times New Roman", "Times Roman", Times, serif;
   font-size: var(--body-font-size-m);
   line-height: var(--body-line-height);
   padding: var(--header-height) 0 0;
